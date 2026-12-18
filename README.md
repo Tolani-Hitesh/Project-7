@@ -34,25 +34,25 @@ This topic adds new data to the end of an existing file without removing its pre
 
 ## Output Screenshots
 
-### Output 1 - Current Time and Date Difference
+### Output 1 
 ![Output 1](output1.png)
 
-### Output 2 - Custom Date Format
+### Output 2 
 ![Output 2](output2.png)
 
-### Output 3 - Stopwatch
+### Output 3 
 ![Output 3](output3.png)
 
-### Output 4 - Countdown Timer
+### Output 4 
 ![Output 4](output4.png)
 
-### Output 5 - Create File and Write File
+### Output 5 
 ![Output 5](output5.png)
 
-### Output 6 - Read File
+### Output 6 
 ![Output 6](output6.png)
 
-### Output 7 - Append File
+### Output 7 
 ![Output 7](output7.png)
 
 ## Conclusion
